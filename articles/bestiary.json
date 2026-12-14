@@ -1,0 +1,320 @@
+[
+ {
+  "section": "bestiary",
+  "name": "Auroch",
+  "intro": "Aurochs roam the cold northern marches in ill-tempered herds. A wounded bull can gore a hunter before the rest of the herd tramples the body.",
+  "img": "/icons/f998774b86d9272f.png",
+  "group": "",
+  "url": "/bestiary/auroch/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>4</dd></div><div><dt>Mass</dt><dd>110</dd></div><div><dt>Danger</dt><dd>0.5</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/auroch-pasture/\"><img src=\"/icons/f998774b86d9272f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Auroch Pasture</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean, Savanna, Jungle, Volcanic</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Aurochs"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Balticrawler",
+  "intro": "These bloated cave grubs rasp fungus from the stone in lightless warrens. Miners know to keep their lanterns high and their fingers clear of the feeding maw.",
+  "img": "/icons/98f189f2a015572c.png",
+  "group": "",
+  "url": "/bestiary/balticrawler/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>1</dd></div><div><dt>Mass</dt><dd>200</dd></div><div><dt>Danger</dt><dd>0</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/balticrawler-breeder/\"><img src=\"/icons/98f189f2a015572c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Balticrawler Breeder</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a></p><h2>Habitat</h2><p>Frozen Waste, Tundra, Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean, Arid, Desert, Savanna, Jungle, Volcanic, Vampiric</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Balticrawlers"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Boar",
+  "intro": "Orc warbands prize these savage boars as mounts. Thick hide, tusks and foul temper make a charging boar nearly as dangerous as the greenskin on its back.",
+  "img": "/icons/e5c6fb47154a7e47.png",
+  "group": "",
+  "url": "/bestiary/boar/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>5</dd></div><div><dt>Mass</dt><dd>300</dd></div><div><dt>Danger</dt><dd>0.5</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/boar-pasture/\"><img src=\"/icons/e5c6fb47154a7e47.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Boar Pasture</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Temperate Forest, Temperate Plains, Savanna, Jungle</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Boars"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Carnosaur",
+  "intro": "Among the oldest terrors of Lustria, Carnosaurs stalk the steaming jungle with jaws fit to crush a warrior and mount together.",
+  "img": "/icons/7e9a4d4dff4c62d9.png",
+  "group": "",
+  "url": "/bestiary/carnosaur/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>6</dd></div><div><dt>Mass</dt><dd>700</dd></div><div><dt>Danger</dt><dd>0.5</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/carnosaur-pen/\"><img src=\"/icons/7e9a4d4dff4c62d9.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Carnosaur Pen</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>No wild habitat is listed.</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Carnosaurs"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Demigryph",
+  "intro": "The Empire prizes Demigryphs for their strength and ferocity. Even beneath a knight, a Demigryph can tear through a battle line with beak and talons.",
+  "img": "/icons/b87e9de819df2737.png",
+  "group": "",
+  "url": "/bestiary/demigryph/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>7</dd></div><div><dt>Mass</dt><dd>600</dd></div><div><dt>Danger</dt><dd>1</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Demigryphs"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Dinoris",
+  "intro": "A great flightless bird of the southern wilds, hunted for meat and gaudy plumes. Traders still whisper of golden eggs, though none can show one to a skeptical tax collector.",
+  "img": "/icons/eb6c41292393b341.png",
+  "group": "",
+  "url": "/bestiary/dinoris/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>5</dd></div><div><dt>Mass</dt><dd>35</dd></div><div><dt>Danger</dt><dd>0.25</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Coastal, Mediterranean</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Dinorises"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Entelodont",
+  "intro": "This brutal tusked scavenger feeds a village if brought down. More often it charges the hunters, shrugs off a poor spear thrust and leaves the survivors to drag home their dead.",
+  "img": "/icons/39d43f82eb373412.png",
+  "group": "",
+  "url": "/bestiary/entelodont/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>4</dd></div><div><dt>Mass</dt><dd>55</dd></div><div><dt>Danger</dt><dd>0.25</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/entelodont-pasture/\"><img src=\"/icons/39d43f82eb373412.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Entelodont Pasture</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean, Savanna, Jungle, Volcanic</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Entelodonts"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Horned One",
+  "intro": "Fiercer and harder to master than common Cold Ones, these horned predators are prized by the most daring riders of Lustria.",
+  "img": "/icons/747d413a2219c786.png",
+  "group": "",
+  "url": "/bestiary/horned-one/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>6</dd></div><div><dt>Mass</dt><dd>185</dd></div><div><dt>Danger</dt><dd>0.5</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/horned-ones-pen/\"><img src=\"/icons/747d413a2219c786.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Horned Ones Pen</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>No wild habitat is listed.</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Horned OneS"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Scared Human",
+  "intro": "Mortal thralls kept beneath the gaze of the Vampire Counts. Hunger, terror and the promise of a swift death bind them to their masters.",
+  "img": "/icons/19fd6ff36b660f3b.png",
+  "group": "",
+  "url": "/bestiary/scared-human/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>2</dd></div><div><dt>Mass</dt><dd>70</dd></div><div><dt>Danger</dt><dd>0.3</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/thrall-pen/\"><img src=\"/icons/19fd6ff36b660f3b.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Thrall Pen</a></li></ul><h2>Resources</h2><p><a href=\"/goods/blood/\"><img src=\"/icons/993f38291f47490c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Blood</a>, <a href=\"/goods/leather/\">Leather</a>, <a href=\"/goods/meat/\">Meat</a></p><h2>Habitat</h2><p>Frozen Waste, Tundra, Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean, Arid, Desert, Savanna, Jungle, Volcanic, Vampiric</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": []
+ },
+ {
+  "section": "bestiary",
+  "name": "Horse",
+  "intro": "From Imperial roads to the Bretonnian marches, horses carry riders into battle and haul the wounded back from it.",
+  "img": "",
+  "group": "",
+  "url": "/bestiary/horse/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>5</dd></div><div><dt>Mass</dt><dd>300</dd></div><div><dt>Danger</dt><dd>0.2</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/war-beast-pasture/\"><img src=\"/icons/03c32f8cce98ec34.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">War-Beast Pasture</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean, Savanna, Jungle, Volcanic, Vampiric</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Horses"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Onx",
+  "intro": "A stubborn mountain grazer with horns sharp enough to gut the unwary. Hunters of the high passes leave it be unless winter has emptied their stores.",
+  "img": "/icons/6a7739427cc0b6d9.png",
+  "group": "",
+  "url": "/bestiary/onx/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>4</dd></div><div><dt>Mass</dt><dd>45</dd></div><div><dt>Danger</dt><dd>0.1</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/onx-pasture/\"><img src=\"/icons/6a7739427cc0b6d9.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Onx Pasture</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/fibre/\">Fibre</a></p><h2>Habitat</h2><p>Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean, Savanna, Jungle, Volcanic</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Onxes"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Imperial Silkmoth",
+  "intro": "Tilean merchants carry the eggs of these delicate moths along the Old World trade roads. Their silk fetches a fine price wherever nobles can still afford finery.",
+  "img": "/icons/aeeb9dcf2ed6ce62.png",
+  "group": "",
+  "url": "/bestiary/imperial-silkmoth/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>1</dd></div><div><dt>Mass</dt><dd>5</dd></div><div><dt>Danger</dt><dd>0</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/imperial-silkmoth-grove/\"><img src=\"/icons/aeeb9dcf2ed6ce62.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Imperial Silkmoth Grove</a></li></ul><h2>Resources</h2><p><a href=\"/goods/silk-cocoon/\"><img src=\"/icons/4e30f892bdb5deeb.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Silk Cocoon</a>, <a href=\"/goods/livestock/\">Livestock</a>, <a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/fibre/\">Fibre</a></p><h2>Habitat</h2><p>Temperate Forest, Temperate Plains</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Imperial Silkmoths"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Smilodon",
+  "intro": "A great fanged hunter of the wild places. It usually avoids armed travellers, but a hungry beast will follow a blood trail straight into camp.",
+  "img": "/icons/72f0930233c3d478.png",
+  "group": "",
+  "url": "/bestiary/smilodon/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>6</dd></div><div><dt>Mass</dt><dd>75</dd></div><div><dt>Danger</dt><dd>1</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Savanna, Jungle</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Smilodons"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Squig",
+  "intro": "Part beast, part snapping maw, a Squig bounds through greenskin caves and battle lines alike, biting whatever it can catch.",
+  "img": "/icons/3eb29f72d8ee021c.png",
+  "group": "",
+  "url": "/bestiary/squig/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>3</dd></div><div><dt>Mass</dt><dd>125</dd></div><div><dt>Danger</dt><dd>0.4</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/squig-pasture/\"><img src=\"/icons/3eb29f72d8ee021c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Squig Pasture</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/squig/\"><img src=\"/icons/65e63f96ac19484d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Squig</a>, <a href=\"/goods/slime/\"><img src=\"/icons/46b7685892f5f8d9.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Slime</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Temperate Forest, Temperate Plains, Coastal, Mediterranean, Arid, Savanna, Jungle, Volcanic, Vampiric</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Squigs"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Stagbeast",
+  "intro": "The antlers of this great plains beast tempt hunters into a fatal mistake. When the herd turns, hooves and points of bone leave little for the carrion birds.",
+  "img": "/icons/1b9a4f95995b7a85.png",
+  "group": "",
+  "url": "/bestiary/stagbeast/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>5</dd></div><div><dt>Mass</dt><dd>75</dd></div><div><dt>Danger</dt><dd>0.2</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Temperate Forest, Temperate Plains, Savanna, Jungle</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Stagbeasts"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Stegadon",
+  "intro": "An armoured giant of Lustria, the Stegadon bears horn and bony plate through the jungle. Few predators dare test one, and fewer survive the charge.",
+  "img": "/icons/7d5812e4e88b6955.png",
+  "group": "",
+  "url": "/bestiary/stegadon/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>5</dd></div><div><dt>Mass</dt><dd>800</dd></div><div><dt>Danger</dt><dd>1</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/stegadon-pen/\"><img src=\"/icons/7d5812e4e88b6955.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Stegadon Pen</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>No wild habitat is listed.</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Stegadons"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Troglodon",
+  "intro": "The Troglodon is a pale terror of Lustria, hunting through buried grottoes by senses other than sight. When it rises to feed, even seasoned warriors fear the dark.",
+  "img": "/icons/480d6ae062b9370b.png",
+  "group": "",
+  "url": "/bestiary/troglodon/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>6</dd></div><div><dt>Mass</dt><dd>800</dd></div><div><dt>Danger</dt><dd>0.5</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/troglodon-pen/\"><img src=\"/icons/480d6ae062b9370b.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Troglodon Pen</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>No wild habitat is listed.</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Troglodons"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Skeletal Steed",
+  "intro": "The reanimated remains of a warhorse, bound into a Black Knight panoply. These steeds do not graze, breed in the wild or produce livestock.",
+  "img": "/icons/729770eaab7f7672.png",
+  "group": "",
+  "url": "/bestiary/skeletal-steed/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>5</dd></div><div><dt>Mass</dt><dd>300</dd></div><div><dt>Danger</dt><dd>0</dd></div></dl><h2>Habitat</h2><p>No wild habitat is listed.</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Skeletal Steeds"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Bound Necroserpent",
+  "intro": "An animated stone serpent used to assemble a complete Necropolis Knight panoply.",
+  "img": "/icons/a10616ef449b2d8c.png",
+  "group": "",
+  "url": "/bestiary/bound-necroserpent/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>4</dd></div><div><dt>Mass</dt><dd>450</dd></div><div><dt>Danger</dt><dd>0</dd></div></dl><h2>Habitat</h2><p>No wild habitat is listed.</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": []
+ },
+ {
+  "section": "bestiary",
+  "name": "Hippogryph",
+  "intro": "The beast’s eagle beak reaches further than its tether. Stable hands measure the rope again after every feeding.",
+  "img": "/icons/9ac64df754d7cb04.png",
+  "group": "",
+  "url": "/bestiary/hippogryph/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>7</dd></div><div><dt>Mass</dt><dd>480</dd></div><div><dt>Danger</dt><dd>0.8</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Continental, Mediterranean</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Hippogryphs"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Royal Pegasus",
+  "intro": "A noble’s heraldry is fastened below the folded wing. An impatient rider learns how little a spiked spur persuades a pegasus.",
+  "img": "/icons/70a61fb6ce347d0d.png",
+  "group": "",
+  "url": "/bestiary/royal-pegasus/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>8</dd></div><div><dt>Mass</dt><dd>440</dd></div><div><dt>Danger</dt><dd>0.25</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/royal-pegasus-mews/\"><img src=\"/icons/70a61fb6ce347d0d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Royal Pegasus Mews</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Temperate Plains, Mediterranean</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Royal Pegasi"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Great Spirit Longma",
+  "intro": "A crown of horns shades a dragonlike head; iron talons scrape the tiles. Even a gate master lets the groom approach first.",
+  "img": "/icons/8406943a281ba92a.png",
+  "group": "",
+  "url": "/bestiary/great-spirit-longma/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>8</dd></div><div><dt>Mass</dt><dd>470</dd></div><div><dt>Danger</dt><dd>0.63</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/spirit-longma-court/\"><img src=\"/icons/8406943a281ba92a.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Spirit Longma Court</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Temperate Plains, Continental</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": []
+ },
+ {
+  "section": "bestiary",
+  "name": "Vermilion Warbird",
+  "intro": "Vermilion feathers drift from the roost like burnt scraps of silk. Lantern crews pay dearly for a bird accustomed to a cage.",
+  "img": "/icons/7eb1bac9ee8772f9.png",
+  "group": "",
+  "url": "/bestiary/vermilion-warbird/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>6</dd></div><div><dt>Mass</dt><dd>69</dd></div><div><dt>Danger</dt><dd>0.22</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Temperate Plains, Jungle</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Vermilion Warbirds"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Snow Leopard",
+  "intro": "In drifting snow it vanishes between one heartbeat and the next. Only the long tail betrays it on an open ridge.",
+  "img": "/icons/77a392c16dc1eec3.png",
+  "group": "",
+  "url": "/bestiary/snow-leopard/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>8</dd></div><div><dt>Mass</dt><dd>74</dd></div><div><dt>Danger</dt><dd>0.43</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Tundra, Frozen Waste, Continental</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Snow Leopards"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "War Bear",
+  "intro": "Old claw marks score the harness buckles. A bear accepts a rider it remembers; an unfamiliar voice has buried many a groom.",
+  "img": "/icons/b85139dc813ace86.png",
+  "group": "",
+  "url": "/bestiary/war-bear/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>5</dd></div><div><dt>Mass</dt><dd>500</dd></div><div><dt>Danger</dt><dd>0.75</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/war-bear-enclosure/\"><img src=\"/icons/b85139dc813ace86.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">War Bear Enclosure</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Tundra, Continental, Frozen Waste</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "War Bears"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Deepwood Hound",
+  "intro": "A low grey streak races between the roots. The hound waits for its keeper’s whistle before it gives tongue.",
+  "img": "/icons/58d2e58804aa22fa.png",
+  "group": "",
+  "url": "/bestiary/deepwood-hound/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>7</dd></div><div><dt>Mass</dt><dd>53</dd></div><div><dt>Danger</dt><dd>0.15</dd></div></dl><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Temperate Forest</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Deepwood Hounds"
+  ]
+ },
+ {
+  "section": "bestiary",
+  "name": "Great Stag",
+  "intro": "Beneath the antlers, green harness scarcely breaks the outline of the boughs. A handler approaches with an empty hand.",
+  "img": "/icons/dccd74fd81618399.png",
+  "group": "",
+  "url": "/bestiary/great-stag/",
+  "body": "<dl class=\"facts\"><div><dt>Speed</dt><dd>6</dd></div><div><dt>Mass</dt><dd>330</dd></div><div><dt>Danger</dt><dd>0.3</dd></div></dl><h2>Associated buildings</h2><ul class=\"sublist\"><li><a href=\"/buildings/great-stag-glade/\"><img src=\"/icons/dccd74fd81618399.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Great Stag Glade</a></li></ul><h2>Resources</h2><p><a href=\"/goods/meat/\">Meat</a>, <a href=\"/goods/leather/\">Leather</a></p><h2>Habitat</h2><p>Temperate Forest, Continental</p><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\">From recruits to a field army</a></li></ul>",
+  "find": [
+   "Great Stags"
+  ]
+ }
+]

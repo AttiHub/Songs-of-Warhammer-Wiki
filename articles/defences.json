@@ -1,0 +1,842 @@
+[
+ {
+  "section": "defences",
+  "name": "Helblaster battery",
+  "intro": "Rakes a fan of attackers. Most dangerous at close range.",
+  "img": "/icons/e7e36c84a60ba0bf.png",
+  "group": "The Empire",
+  "url": "/defences/helblaster-battery/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/the-empire/\">The Empire</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 14 tiles</dd></div><div><dt>Targets</dt><dd>Up to 7</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>8s</td></tr><tr><td>2 of 3</td><td>12s</td></tr><tr><td>1 of 3</td><td>24s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in The Empire</h2><ul class=\"sublist\"><li><a href=\"/defences/white-wolf-yard/\"><img src=\"/icons/c203ac42854b22fc.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">White Wolf yard</a></li><li><a href=\"/defences/shallyas-hospice/\"><img src=\"/icons/f56149446a779a7e.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Shallya’s hospice</a></li><li><a href=\"/defences/gate-of-morr/\"><img src=\"/icons/f6c60427a26dfeaa.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Gate of Morr</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "White Wolf yard",
+  "intro": "Speeds up one company. Runners and riders hit harder.",
+  "img": "/icons/c203ac42854b22fc.png",
+  "group": "The Empire",
+  "url": "/defences/white-wolf-yard/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/the-empire/\">The Empire</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 17 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>9s</td></tr><tr><td>3 of 4</td><td>12s</td></tr><tr><td>2 of 4</td><td>18s</td></tr><tr><td>1 of 4</td><td>36s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in The Empire</h2><ul class=\"sublist\"><li><a href=\"/defences/helblaster-battery/\"><img src=\"/icons/e7e36c84a60ba0bf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Helblaster battery</a></li><li><a href=\"/defences/shallyas-hospice/\"><img src=\"/icons/f56149446a779a7e.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Shallya’s hospice</a></li><li><a href=\"/defences/gate-of-morr/\"><img src=\"/icons/f6c60427a26dfeaa.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Gate of Morr</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Shallya’s hospice",
+  "intro": "Tends the worst wounds and shelters critical patients from the next blows.",
+  "img": "/icons/f56149446a779a7e.png",
+  "group": "The Empire",
+  "url": "/defences/shallyas-hospice/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/the-empire/\">The Empire</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 3</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>10s</td></tr><tr><td>2 of 3</td><td>15s</td></tr><tr><td>1 of 3</td><td>30s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in The Empire</h2><ul class=\"sublist\"><li><a href=\"/defences/helblaster-battery/\"><img src=\"/icons/e7e36c84a60ba0bf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Helblaster battery</a></li><li><a href=\"/defences/white-wolf-yard/\"><img src=\"/icons/c203ac42854b22fc.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">White Wolf yard</a></li><li><a href=\"/defences/gate-of-morr/\"><img src=\"/icons/f6c60427a26dfeaa.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Gate of Morr</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Gate of Morr",
+  "intro": "Weakens and tires a ring of foes. Seeks out the undead, who suffer most.",
+  "img": "/icons/f6c60427a26dfeaa.png",
+  "group": "The Empire",
+  "url": "/defences/gate-of-morr/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/the-empire/\">The Empire</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>8s</td></tr><tr><td>1 of 2</td><td>16s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in The Empire</h2><ul class=\"sublist\"><li><a href=\"/defences/helblaster-battery/\"><img src=\"/icons/e7e36c84a60ba0bf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Helblaster battery</a></li><li><a href=\"/defences/white-wolf-yard/\"><img src=\"/icons/c203ac42854b22fc.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">White Wolf yard</a></li><li><a href=\"/defences/shallyas-hospice/\"><img src=\"/icons/f56149446a779a7e.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Shallya’s hospice</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Big Stabba line",
+  "intro": "Catches a moving front. Riders and runners take extra damage and lose speed.",
+  "img": "/icons/b5ece7dd32c36eb9.png",
+  "group": "Orcs",
+  "url": "/defences/big-stabba-line/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/orcs/\">Orcs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 10 tiles</dd></div><div><dt>Targets</dt><dd>Up to 4</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>6s</td></tr><tr><td>2 of 3</td><td>9s</td></tr><tr><td>1 of 3</td><td>18s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Orcs</h2><ul class=\"sublist\"><li><a href=\"/defences/foot-of-gork/\"><img src=\"/icons/70a9171fe08e1644.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Foot of Gork</a></li><li><a href=\"/defences/eye-of-mork/\"><img src=\"/icons/bf47a6c226a5dc69.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eye of Mork</a></li><li><a href=\"/defences/waaagh-drums/\"><img src=\"/icons/7c78f035d5c5d9bb.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Waaagh! drums</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Foot of Gork",
+  "intro": "Stamps on large units. Every foe caught in the stomp makes it hit harder.",
+  "img": "/icons/70a9171fe08e1644.png",
+  "group": "Orcs",
+  "url": "/defences/foot-of-gork/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/orcs/\">Orcs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 16 tiles</dd></div><div><dt>Targets</dt><dd>Up to 8</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>12s</td></tr><tr><td>3 of 4</td><td>16s</td></tr><tr><td>2 of 4</td><td>24s</td></tr><tr><td>1 of 4</td><td>48s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Orcs</h2><ul class=\"sublist\"><li><a href=\"/defences/big-stabba-line/\"><img src=\"/icons/b5ece7dd32c36eb9.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Big Stabba line</a></li><li><a href=\"/defences/eye-of-mork/\"><img src=\"/icons/bf47a6c226a5dc69.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eye of Mork</a></li><li><a href=\"/defences/waaagh-drums/\"><img src=\"/icons/7c78f035d5c5d9bb.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Waaagh! drums</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Eye of Mork",
+  "intro": "Marks distant foes, especially shooters. Marked targets slow down and take more damage.",
+  "img": "/icons/bf47a6c226a5dc69.png",
+  "group": "Orcs",
+  "url": "/defences/eye-of-mork/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/orcs/\">Orcs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 19 tiles</dd></div><div><dt>Targets</dt><dd>Up to 3</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>7s</td></tr><tr><td>2 of 3</td><td>10.5s</td></tr><tr><td>1 of 3</td><td>21s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Orcs</h2><ul class=\"sublist\"><li><a href=\"/defences/big-stabba-line/\"><img src=\"/icons/b5ece7dd32c36eb9.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Big Stabba line</a></li><li><a href=\"/defences/foot-of-gork/\"><img src=\"/icons/70a9171fe08e1644.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Foot of Gork</a></li><li><a href=\"/defences/waaagh-drums/\"><img src=\"/icons/7c78f035d5c5d9bb.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Waaagh! drums</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Waaagh! drums",
+  "intro": "Bolsters fighters in the thick of it. More nearby enemies mean harder blows.",
+  "img": "/icons/7c78f035d5c5d9bb.png",
+  "group": "Orcs",
+  "url": "/defences/waaagh-drums/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/orcs/\">Orcs</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 10</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Orcs</h2><ul class=\"sublist\"><li><a href=\"/defences/big-stabba-line/\"><img src=\"/icons/b5ece7dd32c36eb9.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Big Stabba line</a></li><li><a href=\"/defences/foot-of-gork/\"><img src=\"/icons/70a9171fe08e1644.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Foot of Gork</a></li><li><a href=\"/defences/eye-of-mork/\"><img src=\"/icons/bf47a6c226a5dc69.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eye of Mork</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Eagle Claw terrace",
+  "intro": "Pierces a narrow file. The first foe takes the hardest hit.",
+  "img": "/icons/14fc56bea3c504f7.png",
+  "group": "High Elves",
+  "url": "/defences/eagle-claw-terrace/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/high-elves/\">High Elves</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 24 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>8s</td></tr><tr><td>2 of 3</td><td>12s</td></tr><tr><td>1 of 3</td><td>24s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in High Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/mirror-of-hoeth/\"><img src=\"/icons/d301b39f165137b5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Mirror of Hoeth</a></li><li><a href=\"/defences/tears-of-isha/\"><img src=\"/icons/56f602f97d006cd4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tears of Isha</a></li><li><a href=\"/defences/flame-of-asuryan/\"><img src=\"/icons/da543765e34e7a56.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Flame of Asuryan</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Mirror of Hoeth",
+  "intro": "Shields a vulnerable line and helps it move. Deeper wounds draw stronger wards.",
+  "img": "/icons/d301b39f165137b5.png",
+  "group": "High Elves",
+  "url": "/defences/mirror-of-hoeth/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/high-elves/\">High Elves</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 16 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>9s</td></tr><tr><td>3 of 4</td><td>12s</td></tr><tr><td>2 of 4</td><td>18s</td></tr><tr><td>1 of 4</td><td>36s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in High Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/eagle-claw-terrace/\"><img src=\"/icons/14fc56bea3c504f7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eagle Claw terrace</a></li><li><a href=\"/defences/tears-of-isha/\"><img src=\"/icons/56f602f97d006cd4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tears of Isha</a></li><li><a href=\"/defences/flame-of-asuryan/\"><img src=\"/icons/da543765e34e7a56.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Flame of Asuryan</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Tears of Isha",
+  "intro": "Shares a pool of healing among the wounded. Fewer patients get a larger share.",
+  "img": "/icons/56f602f97d006cd4.png",
+  "group": "High Elves",
+  "url": "/defences/tears-of-isha/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/high-elves/\">High Elves</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 14 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>11s</td></tr><tr><td>2 of 3</td><td>16.5s</td></tr><tr><td>1 of 3</td><td>33s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in High Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/eagle-claw-terrace/\"><img src=\"/icons/14fc56bea3c504f7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eagle Claw terrace</a></li><li><a href=\"/defences/mirror-of-hoeth/\"><img src=\"/icons/d301b39f165137b5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Mirror of Hoeth</a></li><li><a href=\"/defences/flame-of-asuryan/\"><img src=\"/icons/da543765e34e7a56.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Flame of Asuryan</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Flame of Asuryan",
+  "intro": "Scorches fresh reserves in one unit and dulls their attacks.",
+  "img": "/icons/da543765e34e7a56.png",
+  "group": "High Elves",
+  "url": "/defences/flame-of-asuryan/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/high-elves/\">High Elves</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 4</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>8s</td></tr><tr><td>1 of 2</td><td>16s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in High Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/eagle-claw-terrace/\"><img src=\"/icons/14fc56bea3c504f7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eagle Claw terrace</a></li><li><a href=\"/defences/mirror-of-hoeth/\"><img src=\"/icons/d301b39f165137b5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Mirror of Hoeth</a></li><li><a href=\"/defences/tears-of-isha/\"><img src=\"/icons/56f602f97d006cd4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tears of Isha</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Oathstone",
+  "intro": "Steadies one company and braces its line. Standing troops gain the most protection.",
+  "img": "/icons/0516d9d4c1226eac.png",
+  "group": "Dwarfs",
+  "url": "/defences/oathstone/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dwarfs/\">Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 12 tiles</dd></div><div><dt>Targets</dt><dd>Up to 8</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>9s</td></tr><tr><td>2 of 3</td><td>13.5s</td></tr><tr><td>1 of 3</td><td>27s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/anvil-of-doom/\"><img src=\"/icons/45442d8e1ffe22c7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Anvil of Doom</a></li><li><a href=\"/defences/book-of-grudges/\"><img src=\"/icons/faccad49fcb0111f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Book of Grudges</a></li><li><a href=\"/defences/gyrocopter-pad/\"><img src=\"/icons/25e0e797c1c05bd7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Gyrocopter pad</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Anvil of Doom",
+  "intro": "Wrath and Ruin strikes a knot of troops. The heavier their armour, the longer each step takes.",
+  "img": "/icons/45442d8e1ffe22c7.png",
+  "group": "Dwarfs",
+  "url": "/defences/anvil-of-doom/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dwarfs/\">Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 17 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>9s</td></tr><tr><td>3 of 4</td><td>12s</td></tr><tr><td>2 of 4</td><td>18s</td></tr><tr><td>1 of 4</td><td>36s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/oathstone/\"><img src=\"/icons/0516d9d4c1226eac.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Oathstone</a></li><li><a href=\"/defences/book-of-grudges/\"><img src=\"/icons/faccad49fcb0111f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Book of Grudges</a></li><li><a href=\"/defences/gyrocopter-pad/\"><img src=\"/icons/25e0e797c1c05bd7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Gyrocopter pad</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Book of Grudges",
+  "intro": "Pursues one enemy company. Each repeat hit adds to the grudge, up to three times.",
+  "img": "/icons/faccad49fcb0111f.png",
+  "group": "Dwarfs",
+  "url": "/defences/book-of-grudges/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dwarfs/\">Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 20 tiles</dd></div><div><dt>Targets</dt><dd>Up to 3</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>7s</td></tr><tr><td>2 of 3</td><td>10.5s</td></tr><tr><td>1 of 3</td><td>21s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/oathstone/\"><img src=\"/icons/0516d9d4c1226eac.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Oathstone</a></li><li><a href=\"/defences/anvil-of-doom/\"><img src=\"/icons/45442d8e1ffe22c7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Anvil of Doom</a></li><li><a href=\"/defences/gyrocopter-pad/\"><img src=\"/icons/25e0e797c1c05bd7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Gyrocopter pad</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Gyrocopter pad",
+  "intro": "Sweeps the rear rank. Its first target is hit hardest and shooters tire faster.",
+  "img": "/icons/25e0e797c1c05bd7.png",
+  "group": "Dwarfs",
+  "url": "/defences/gyrocopter-pad/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dwarfs/\">Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 23 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/oathstone/\"><img src=\"/icons/0516d9d4c1226eac.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Oathstone</a></li><li><a href=\"/defences/anvil-of-doom/\"><img src=\"/icons/45442d8e1ffe22c7.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Anvil of Doom</a></li><li><a href=\"/defences/book-of-grudges/\"><img src=\"/icons/faccad49fcb0111f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Book of Grudges</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Fanatic pen",
+  "intro": "Sweeps across a ring of attackers in alternating heavy and light blows, slowing them briefly.",
+  "img": "/icons/23cd19ddf7977996.png",
+  "group": "Goblins",
+  "url": "/defences/fanatic-pen/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/goblins/\">Goblins</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 11 tiles</dd></div><div><dt>Targets</dt><dd>Up to 8</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>8s</td></tr><tr><td>2 of 3</td><td>12s</td></tr><tr><td>1 of 3</td><td>24s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Goblins</h2><ul class=\"sublist\"><li><a href=\"/defences/spider-brood/\"><img src=\"/icons/03b6d7c5e8e226e5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Spider brood</a></li><li><a href=\"/defences/madcap-patch/\"><img src=\"/icons/416752cb11ef53bd.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Madcap patch</a></li><li><a href=\"/defences/doom-diver-ramp/\"><img src=\"/icons/d512ed52292bfd4d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Doom Diver ramp</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Spider brood",
+  "intro": "Webs spread between nearby enemies. Riders and runners struggle most.",
+  "img": "/icons/03b6d7c5e8e226e5.png",
+  "group": "Goblins",
+  "url": "/defences/spider-brood/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/goblins/\">Goblins</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 16 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>8s</td></tr><tr><td>3 of 4</td><td>10.7s</td></tr><tr><td>2 of 4</td><td>16s</td></tr><tr><td>1 of 4</td><td>32s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Goblins</h2><ul class=\"sublist\"><li><a href=\"/defences/fanatic-pen/\"><img src=\"/icons/23cd19ddf7977996.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Fanatic pen</a></li><li><a href=\"/defences/madcap-patch/\"><img src=\"/icons/416752cb11ef53bd.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Madcap patch</a></li><li><a href=\"/defences/doom-diver-ramp/\"><img src=\"/icons/d512ed52292bfd4d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Doom Diver ramp</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Madcap patch",
+  "intro": "Feeds the most exhausted defenders. Restores stamina and gives a brief burst of speed.",
+  "img": "/icons/416752cb11ef53bd.png",
+  "group": "Goblins",
+  "url": "/defences/madcap-patch/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/goblins/\">Goblins</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>7s</td></tr><tr><td>2 of 3</td><td>10.5s</td></tr><tr><td>1 of 3</td><td>21s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Goblins</h2><ul class=\"sublist\"><li><a href=\"/defences/fanatic-pen/\"><img src=\"/icons/23cd19ddf7977996.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Fanatic pen</a></li><li><a href=\"/defences/spider-brood/\"><img src=\"/icons/03b6d7c5e8e226e5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Spider brood</a></li><li><a href=\"/defences/doom-diver-ramp/\"><img src=\"/icons/d512ed52292bfd4d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Doom Diver ramp</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Doom Diver ramp",
+  "intro": "Singles out the farthest attacker. Longer flights hit harder.",
+  "img": "/icons/d512ed52292bfd4d.png",
+  "group": "Goblins",
+  "url": "/defences/doom-diver-ramp/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/goblins/\">Goblins</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 25 tiles</dd></div><div><dt>Targets</dt><dd>Up to 1</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>7s</td></tr><tr><td>1 of 2</td><td>14s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Goblins</h2><ul class=\"sublist\"><li><a href=\"/defences/fanatic-pen/\"><img src=\"/icons/23cd19ddf7977996.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Fanatic pen</a></li><li><a href=\"/defences/spider-brood/\"><img src=\"/icons/03b6d7c5e8e226e5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Spider brood</a></li><li><a href=\"/defences/madcap-patch/\"><img src=\"/icons/416752cb11ef53bd.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Madcap patch</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Warp condenser",
+  "intro": "Lightning leaps between enemies up to four tiles apart. Each jump loses a third of its strength.",
+  "img": "/icons/fe9f9111a7f51232.png",
+  "group": "Skaven",
+  "url": "/defences/warp-condenser/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/skaven/\">Skaven</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 18 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>7s</td></tr><tr><td>2 of 3</td><td>10.5s</td></tr><tr><td>1 of 3</td><td>21s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Skaven</h2><ul class=\"sublist\"><li><a href=\"/defences/plague-censer/\"><img src=\"/icons/89696e6f3cb3cab4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Plague censer</a></li><li><a href=\"/defences/eshin-crawlway/\"><img src=\"/icons/9f8432cf9508540d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eshin crawlway</a></li><li><a href=\"/defences/flesh-lab/\"><img src=\"/icons/d7eb0f4bbeccd297.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Flesh lab</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Plague censer",
+  "intro": "Sickens one large unit. Wounded enemies tire faster and the whole group hits less hard.",
+  "img": "/icons/89696e6f3cb3cab4.png",
+  "group": "Skaven",
+  "url": "/defences/plague-censer/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/skaven/\">Skaven</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 14 tiles</dd></div><div><dt>Targets</dt><dd>Up to 8</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>10s</td></tr><tr><td>3 of 4</td><td>13.3s</td></tr><tr><td>2 of 4</td><td>20s</td></tr><tr><td>1 of 4</td><td>40s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Skaven</h2><ul class=\"sublist\"><li><a href=\"/defences/warp-condenser/\"><img src=\"/icons/fe9f9111a7f51232.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warp condenser</a></li><li><a href=\"/defences/eshin-crawlway/\"><img src=\"/icons/9f8432cf9508540d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eshin crawlway</a></li><li><a href=\"/defences/flesh-lab/\"><img src=\"/icons/d7eb0f4bbeccd297.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Flesh lab</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Eshin crawlway",
+  "intro": "Ambushes wounded stragglers. Companies down to twelve fighters take extra damage.",
+  "img": "/icons/9f8432cf9508540d.png",
+  "group": "Skaven",
+  "url": "/defences/eshin-crawlway/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/skaven/\">Skaven</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 19 tiles</dd></div><div><dt>Targets</dt><dd>Up to 2</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>6s</td></tr><tr><td>2 of 3</td><td>9s</td></tr><tr><td>1 of 3</td><td>18s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Skaven</h2><ul class=\"sublist\"><li><a href=\"/defences/warp-condenser/\"><img src=\"/icons/fe9f9111a7f51232.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warp condenser</a></li><li><a href=\"/defences/plague-censer/\"><img src=\"/icons/89696e6f3cb3cab4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Plague censer</a></li><li><a href=\"/defences/flesh-lab/\"><img src=\"/icons/d7eb0f4bbeccd297.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Flesh lab</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Flesh lab",
+  "intro": "Stitches up one wounded company. The worst injured get the biggest speed boost.",
+  "img": "/icons/d7eb0f4bbeccd297.png",
+  "group": "Skaven",
+  "url": "/defences/flesh-lab/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/skaven/\">Skaven</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>9s</td></tr><tr><td>1 of 2</td><td>18s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Skaven</h2><ul class=\"sublist\"><li><a href=\"/defences/warp-condenser/\"><img src=\"/icons/fe9f9111a7f51232.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warp condenser</a></li><li><a href=\"/defences/plague-censer/\"><img src=\"/icons/89696e6f3cb3cab4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Plague censer</a></li><li><a href=\"/defences/eshin-crawlway/\"><img src=\"/icons/9f8432cf9508540d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Eshin crawlway</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Reaper battery",
+  "intro": "Sweeps a distant rank with a volley. Shooters suffer a deeper breach in their defences.",
+  "img": "/icons/4db3d7de31821c7e.png",
+  "group": "Dark Elves",
+  "url": "/defences/reaper-battery/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dark-elves/\">Dark Elves</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 20 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>8s</td></tr><tr><td>2 of 3</td><td>12s</td></tr><tr><td>1 of 3</td><td>24s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dark Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/cauldron-of-blood/\"><img src=\"/icons/64be245aacd16fa6.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Cauldron of Blood</a></li><li><a href=\"/defences/har-ganeth-block/\"><img src=\"/icons/04957290bdb737a8.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Har Ganeth block</a></li><li><a href=\"/defences/ghrond-watchglass/\"><img src=\"/icons/b4d6a8e43fd8d2cf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ghrond watchglass</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Cauldron of Blood",
+  "intro": "Drives wounded defenders into a frenzy. Blood loss adds strength to their blows.",
+  "img": "/icons/64be245aacd16fa6.png",
+  "group": "Dark Elves",
+  "url": "/defences/cauldron-of-blood/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dark-elves/\">Dark Elves</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 14 tiles</dd></div><div><dt>Targets</dt><dd>Up to 7</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>8s</td></tr><tr><td>3 of 4</td><td>10.7s</td></tr><tr><td>2 of 4</td><td>16s</td></tr><tr><td>1 of 4</td><td>32s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dark Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/reaper-battery/\"><img src=\"/icons/4db3d7de31821c7e.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Reaper battery</a></li><li><a href=\"/defences/har-ganeth-block/\"><img src=\"/icons/04957290bdb737a8.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Har Ganeth block</a></li><li><a href=\"/defences/ghrond-watchglass/\"><img src=\"/icons/b4d6a8e43fd8d2cf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ghrond watchglass</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Har Ganeth block",
+  "intro": "Hunts the wounded. A foe with at least half their health gone takes a much heavier blow.",
+  "img": "/icons/04957290bdb737a8.png",
+  "group": "Dark Elves",
+  "url": "/defences/har-ganeth-block/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dark-elves/\">Dark Elves</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 12 tiles</dd></div><div><dt>Targets</dt><dd>Up to 2</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>6s</td></tr><tr><td>2 of 3</td><td>9s</td></tr><tr><td>1 of 3</td><td>18s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dark Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/reaper-battery/\"><img src=\"/icons/4db3d7de31821c7e.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Reaper battery</a></li><li><a href=\"/defences/cauldron-of-blood/\"><img src=\"/icons/64be245aacd16fa6.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Cauldron of Blood</a></li><li><a href=\"/defences/ghrond-watchglass/\"><img src=\"/icons/b4d6a8e43fd8d2cf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ghrond watchglass</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Ghrond watchglass",
+  "intro": "Curses fresh troops, weakening their defences and draining the strength from their first blows.",
+  "img": "/icons/b4d6a8e43fd8d2cf.png",
+  "group": "Dark Elves",
+  "url": "/defences/ghrond-watchglass/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/dark-elves/\">Dark Elves</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 22 tiles</dd></div><div><dt>Targets</dt><dd>Up to 4</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Dark Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/reaper-battery/\"><img src=\"/icons/4db3d7de31821c7e.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Reaper battery</a></li><li><a href=\"/defences/cauldron-of-blood/\"><img src=\"/icons/64be245aacd16fa6.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Cauldron of Blood</a></li><li><a href=\"/defences/har-ganeth-block/\"><img src=\"/icons/04957290bdb737a8.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Har Ganeth block</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Corpse cart",
+  "intro": "Knits flesh and lends strength to a cluster of defenders. The undead gain more than the living.",
+  "img": "/icons/512f645a1c19db5c.png",
+  "group": "Vampire Counts",
+  "url": "/defences/corpse-cart/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/vampire-counts/\">Vampire Counts</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>9s</td></tr><tr><td>2 of 3</td><td>13.5s</td></tr><tr><td>1 of 3</td><td>27s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Vampire Counts</h2><ul class=\"sublist\"><li><a href=\"/defences/banshee-cairn/\"><img src=\"/icons/bded2ffacb82b538.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Banshee cairn</a></li><li><a href=\"/defences/blood-chalice/\"><img src=\"/icons/0f302056332d3adf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Blood chalice</a></li><li><a href=\"/defences/wraith-fog/\"><img src=\"/icons/41d80877131b18b1.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Wraith fog</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Banshee cairn",
+  "intro": "A wail tires enemies in a cone. It wounds exhausted foes more deeply.",
+  "img": "/icons/bded2ffacb82b538.png",
+  "group": "Vampire Counts",
+  "url": "/defences/banshee-cairn/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/vampire-counts/\">Vampire Counts</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 7</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>9s</td></tr><tr><td>3 of 4</td><td>12s</td></tr><tr><td>2 of 4</td><td>18s</td></tr><tr><td>1 of 4</td><td>36s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Vampire Counts</h2><ul class=\"sublist\"><li><a href=\"/defences/corpse-cart/\"><img src=\"/icons/512f645a1c19db5c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Corpse cart</a></li><li><a href=\"/defences/blood-chalice/\"><img src=\"/icons/0f302056332d3adf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Blood chalice</a></li><li><a href=\"/defences/wraith-fog/\"><img src=\"/icons/41d80877131b18b1.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Wraith fog</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Blood chalice",
+  "intro": "Drains healthy foes and transfers half the blood actually lost to the most wounded defender.",
+  "img": "/icons/0f302056332d3adf.png",
+  "group": "Vampire Counts",
+  "url": "/defences/blood-chalice/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/vampire-counts/\">Vampire Counts</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 14 tiles</dd></div><div><dt>Targets</dt><dd>Up to 2</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>9s</td></tr><tr><td>2 of 3</td><td>13.5s</td></tr><tr><td>1 of 3</td><td>27s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Vampire Counts</h2><ul class=\"sublist\"><li><a href=\"/defences/corpse-cart/\"><img src=\"/icons/512f645a1c19db5c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Corpse cart</a></li><li><a href=\"/defences/banshee-cairn/\"><img src=\"/icons/bded2ffacb82b538.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Banshee cairn</a></li><li><a href=\"/defences/wraith-fog/\"><img src=\"/icons/41d80877131b18b1.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Wraith fog</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Wraith fog",
+  "intro": "Slows a group and blunts missile fire. The fog lingers longer at night.",
+  "img": "/icons/41d80877131b18b1.png",
+  "group": "Vampire Counts",
+  "url": "/defences/wraith-fog/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/vampire-counts/\">Vampire Counts</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 16 tiles</dd></div><div><dt>Targets</dt><dd>Up to 8</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Vampire Counts</h2><ul class=\"sublist\"><li><a href=\"/defences/corpse-cart/\"><img src=\"/icons/512f645a1c19db5c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Corpse cart</a></li><li><a href=\"/defences/banshee-cairn/\"><img src=\"/icons/bded2ffacb82b538.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Banshee cairn</a></li><li><a href=\"/defences/blood-chalice/\"><img src=\"/icons/0f302056332d3adf.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Blood chalice</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Casket of Souls",
+  "intro": "Leaps through fresh ranks. The first soul loses the most stamina.",
+  "img": "/icons/517914f21f1e5124.png",
+  "group": "Tomb Kings",
+  "url": "/defences/casket-of-souls/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/tomb-kings/\">Tomb Kings</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 19 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>11s</td></tr><tr><td>2 of 3</td><td>16.5s</td></tr><tr><td>1 of 3</td><td>33s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Tomb Kings</h2><ul class=\"sublist\"><li><a href=\"/defences/tomb-scorpion-pit/\"><img src=\"/icons/59a1ac3f6fe637a2.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tomb Scorpion pit</a></li><li><a href=\"/defences/mortuary-barque/\"><img src=\"/icons/eec9ff211d08313a.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Mortuary barque</a></li><li><a href=\"/defences/ushabti-sentinels/\"><img src=\"/icons/39dae79dff1b8b13.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ushabti sentinels</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Tomb Scorpion pit",
+  "intro": "Erupts beneath the rear rank. The lead victim takes the brunt of the hit and slow.",
+  "img": "/icons/59a1ac3f6fe637a2.png",
+  "group": "Tomb Kings",
+  "url": "/defences/tomb-scorpion-pit/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/tomb-kings/\">Tomb Kings</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 18 tiles</dd></div><div><dt>Targets</dt><dd>Up to 3</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>8s</td></tr><tr><td>3 of 4</td><td>10.7s</td></tr><tr><td>2 of 4</td><td>16s</td></tr><tr><td>1 of 4</td><td>32s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Tomb Kings</h2><ul class=\"sublist\"><li><a href=\"/defences/casket-of-souls/\"><img src=\"/icons/517914f21f1e5124.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Casket of Souls</a></li><li><a href=\"/defences/mortuary-barque/\"><img src=\"/icons/eec9ff211d08313a.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Mortuary barque</a></li><li><a href=\"/defences/ushabti-sentinels/\"><img src=\"/icons/39dae79dff1b8b13.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ushabti sentinels</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Mortuary barque",
+  "intro": "Rebinds the weakest company, mending wounds and restoring courage and stamina.",
+  "img": "/icons/eec9ff211d08313a.png",
+  "group": "Tomb Kings",
+  "url": "/defences/mortuary-barque/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/tomb-kings/\">Tomb Kings</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 17 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>12s</td></tr><tr><td>2 of 3</td><td>18s</td></tr><tr><td>1 of 3</td><td>36s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Tomb Kings</h2><ul class=\"sublist\"><li><a href=\"/defences/casket-of-souls/\"><img src=\"/icons/517914f21f1e5124.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Casket of Souls</a></li><li><a href=\"/defences/tomb-scorpion-pit/\"><img src=\"/icons/59a1ac3f6fe637a2.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tomb Scorpion pit</a></li><li><a href=\"/defences/ushabti-sentinels/\"><img src=\"/icons/39dae79dff1b8b13.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ushabti sentinels</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Ushabti sentinels",
+  "intro": "Hardens a front rank like living stone. Armour strengthens the ward and the line strikes harder.",
+  "img": "/icons/39dae79dff1b8b13.png",
+  "group": "Tomb Kings",
+  "url": "/defences/ushabti-sentinels/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/tomb-kings/\">Tomb Kings</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 11 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>8s</td></tr><tr><td>1 of 2</td><td>16s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Tomb Kings</h2><ul class=\"sublist\"><li><a href=\"/defences/casket-of-souls/\"><img src=\"/icons/517914f21f1e5124.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Casket of Souls</a></li><li><a href=\"/defences/tomb-scorpion-pit/\"><img src=\"/icons/59a1ac3f6fe637a2.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tomb Scorpion pit</a></li><li><a href=\"/defences/mortuary-barque/\"><img src=\"/icons/eec9ff211d08313a.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Mortuary barque</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Solar Engine",
+  "intro": "Burns through a file of heavily armoured foes. Daylight strengthens the beam.",
+  "img": "/icons/9a255947d6531374.png",
+  "group": "Lizardmen",
+  "url": "/defences/solar-engine/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/lizardmen/\">Lizardmen</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 21 tiles</dd></div><div><dt>Targets</dt><dd>Up to 3</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>9s</td></tr><tr><td>2 of 3</td><td>13.5s</td></tr><tr><td>1 of 3</td><td>27s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Lizardmen</h2><ul class=\"sublist\"><li><a href=\"/defences/salamander-den/\"><img src=\"/icons/95f6634d67f36a61.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Salamander den</a></li><li><a href=\"/defences/serpents-of-sotek/\"><img src=\"/icons/10d1b38913b61a8f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Serpents of Sotek</a></li><li><a href=\"/defences/cohort-drums/\"><img src=\"/icons/5b1d2990e1e21139.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Cohort drums</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Salamander den",
+  "intro": "Scalds and exhausts the closest attackers in a cone. Heat falls off with distance.",
+  "img": "/icons/95f6634d67f36a61.png",
+  "group": "Lizardmen",
+  "url": "/defences/salamander-den/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/lizardmen/\">Lizardmen</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 12 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>8s</td></tr><tr><td>3 of 4</td><td>10.7s</td></tr><tr><td>2 of 4</td><td>16s</td></tr><tr><td>1 of 4</td><td>32s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Lizardmen</h2><ul class=\"sublist\"><li><a href=\"/defences/solar-engine/\"><img src=\"/icons/9a255947d6531374.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Solar Engine</a></li><li><a href=\"/defences/serpents-of-sotek/\"><img src=\"/icons/10d1b38913b61a8f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Serpents of Sotek</a></li><li><a href=\"/defences/cohort-drums/\"><img src=\"/icons/5b1d2990e1e21139.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Cohort drums</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Serpents of Sotek",
+  "intro": "Serpents follow blood from one foe to the next. Bites slow enemies and punish open wounds.",
+  "img": "/icons/10d1b38913b61a8f.png",
+  "group": "Lizardmen",
+  "url": "/defences/serpents-of-sotek/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/lizardmen/\">Lizardmen</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 14 tiles</dd></div><div><dt>Targets</dt><dd>Up to 7</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>8s</td></tr><tr><td>2 of 3</td><td>12s</td></tr><tr><td>1 of 3</td><td>24s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Lizardmen</h2><ul class=\"sublist\"><li><a href=\"/defences/solar-engine/\"><img src=\"/icons/9a255947d6531374.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Solar Engine</a></li><li><a href=\"/defences/salamander-den/\"><img src=\"/icons/95f6634d67f36a61.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Salamander den</a></li><li><a href=\"/defences/cohort-drums/\"><img src=\"/icons/5b1d2990e1e21139.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Cohort drums</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Cohort drums",
+  "intro": "Steadies tired fighters. Two or more allied races in range give the cohort a stronger attack.",
+  "img": "/icons/5b1d2990e1e21139.png",
+  "group": "Lizardmen",
+  "url": "/defences/cohort-drums/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/lizardmen/\">Lizardmen</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 16 tiles</dd></div><div><dt>Targets</dt><dd>Up to 8</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Lizardmen</h2><ul class=\"sublist\"><li><a href=\"/defences/solar-engine/\"><img src=\"/icons/9a255947d6531374.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Solar Engine</a></li><li><a href=\"/defences/salamander-den/\"><img src=\"/icons/95f6634d67f36a61.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Salamander den</a></li><li><a href=\"/defences/serpents-of-sotek/\"><img src=\"/icons/10d1b38913b61a8f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Serpents of Sotek</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Warhawk roost",
+  "intro": "Dives on distant shooters, wounding them severely and disrupting their attacks.",
+  "img": "/icons/0a920f6bd0ce6844.png",
+  "group": "Wood Elves",
+  "url": "/defences/warhawk-roost/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/wood-elves/\">Wood Elves</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 24 tiles</dd></div><div><dt>Targets</dt><dd>Up to 2</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>7s</td></tr><tr><td>2 of 3</td><td>10.5s</td></tr><tr><td>1 of 3</td><td>21s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Wood Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/horn-of-the-hunt/\"><img src=\"/icons/801084a4462c0b57.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Horn of the Hunt</a></li><li><a href=\"/defences/dryad-thicket/\"><img src=\"/icons/2cb71b29a9cbe2a8.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Dryad thicket</a></li><li><a href=\"/defences/oak-of-renewal/\"><img src=\"/icons/4b7d0011b9284fe1.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Oak of Renewal</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Horn of the Hunt",
+  "intro": "Restores the stamina of pursuing allies and speeds their advance. Riders hit harder.",
+  "img": "/icons/801084a4462c0b57.png",
+  "group": "Wood Elves",
+  "url": "/defences/horn-of-the-hunt/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/wood-elves/\">Wood Elves</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 19 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>9s</td></tr><tr><td>3 of 4</td><td>12s</td></tr><tr><td>2 of 4</td><td>18s</td></tr><tr><td>1 of 4</td><td>36s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Wood Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/warhawk-roost/\"><img src=\"/icons/0a920f6bd0ce6844.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warhawk roost</a></li><li><a href=\"/defences/dryad-thicket/\"><img src=\"/icons/2cb71b29a9cbe2a8.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Dryad thicket</a></li><li><a href=\"/defences/oak-of-renewal/\"><img src=\"/icons/4b7d0011b9284fe1.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Oak of Renewal</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Dryad thicket",
+  "intro": "Roots snare and wound a rushing group. Up to ten trees within six tiles tighten the hold.",
+  "img": "/icons/2cb71b29a9cbe2a8.png",
+  "group": "Wood Elves",
+  "url": "/defences/dryad-thicket/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/wood-elves/\">Wood Elves</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>9s</td></tr><tr><td>2 of 3</td><td>13.5s</td></tr><tr><td>1 of 3</td><td>27s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Wood Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/warhawk-roost/\"><img src=\"/icons/0a920f6bd0ce6844.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warhawk roost</a></li><li><a href=\"/defences/horn-of-the-hunt/\"><img src=\"/icons/801084a4462c0b57.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Horn of the Hunt</a></li><li><a href=\"/defences/oak-of-renewal/\"><img src=\"/icons/4b7d0011b9284fe1.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Oak of Renewal</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Oak of Renewal",
+  "intro": "A ring of sap heals and refreshes allies. Up to ten trees within six tiles strengthen healing.",
+  "img": "/icons/4b7d0011b9284fe1.png",
+  "group": "Wood Elves",
+  "url": "/defences/oak-of-renewal/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/wood-elves/\">Wood Elves</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Wood Elves</h2><ul class=\"sublist\"><li><a href=\"/defences/warhawk-roost/\"><img src=\"/icons/0a920f6bd0ce6844.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warhawk roost</a></li><li><a href=\"/defences/horn-of-the-hunt/\"><img src=\"/icons/801084a4462c0b57.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Horn of the Hunt</a></li><li><a href=\"/defences/dryad-thicket/\"><img src=\"/icons/2cb71b29a9cbe2a8.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Dryad thicket</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Field trebuchet",
+  "intro": "Strikes large companies at least eight tiles away. The stone scatters fragments over four tiles.",
+  "img": "/icons/67a03e1c23333140.png",
+  "group": "Bretonnia",
+  "url": "/defences/field-trebuchet/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/bretonnia/\">Bretonnia</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>8–27 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>13s</td></tr><tr><td>2 of 3</td><td>19.5s</td></tr><tr><td>1 of 3</td><td>39s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Bretonnia</h2><ul class=\"sublist\"><li><a href=\"/defences/grail-reliquae/\"><img src=\"/icons/d0fa19f8594d771d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Grail reliquae</a></li><li><a href=\"/defences/tilting-lists/\"><img src=\"/icons/bd824208ab0421ba.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tilting lists</a></li><li><a href=\"/defences/ladys-spring/\"><img src=\"/icons/85b8f5e8fbcf0b39.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Lady’s spring</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Grail reliquae",
+  "intro": "Restores stamina and courage to a single company. Foot soldiers draw the most inspiration.",
+  "img": "/icons/d0fa19f8594d771d.png",
+  "group": "Bretonnia",
+  "url": "/defences/grail-reliquae/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/bretonnia/\">Bretonnia</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 9</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>10s</td></tr><tr><td>3 of 4</td><td>13.3s</td></tr><tr><td>2 of 4</td><td>20s</td></tr><tr><td>1 of 4</td><td>40s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Bretonnia</h2><ul class=\"sublist\"><li><a href=\"/defences/field-trebuchet/\"><img src=\"/icons/67a03e1c23333140.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Field trebuchet</a></li><li><a href=\"/defences/tilting-lists/\"><img src=\"/icons/bd824208ab0421ba.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tilting lists</a></li><li><a href=\"/defences/ladys-spring/\"><img src=\"/icons/85b8f5e8fbcf0b39.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Lady’s spring</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Tilting lists",
+  "intro": "A pennon guides a file of charging troops. Mounted knights gain extra speed and striking power.",
+  "img": "/icons/bd824208ab0421ba.png",
+  "group": "Bretonnia",
+  "url": "/defences/tilting-lists/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/bretonnia/\">Bretonnia</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 19 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>8s</td></tr><tr><td>2 of 3</td><td>12s</td></tr><tr><td>1 of 3</td><td>24s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Bretonnia</h2><ul class=\"sublist\"><li><a href=\"/defences/field-trebuchet/\"><img src=\"/icons/67a03e1c23333140.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Field trebuchet</a></li><li><a href=\"/defences/grail-reliquae/\"><img src=\"/icons/d0fa19f8594d771d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Grail reliquae</a></li><li><a href=\"/defences/ladys-spring/\"><img src=\"/icons/85b8f5e8fbcf0b39.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Lady’s spring</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Lady’s spring",
+  "intro": "The Lady shields exposed fighters and heartens them. Those over a third wounded gain a stronger blessing.",
+  "img": "/icons/85b8f5e8fbcf0b39.png",
+  "group": "Bretonnia",
+  "url": "/defences/ladys-spring/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/bretonnia/\">Bretonnia</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Bretonnia</h2><ul class=\"sublist\"><li><a href=\"/defences/field-trebuchet/\"><img src=\"/icons/67a03e1c23333140.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Field trebuchet</a></li><li><a href=\"/defences/grail-reliquae/\"><img src=\"/icons/d0fa19f8594d771d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Grail reliquae</a></li><li><a href=\"/defences/tilting-lists/\"><img src=\"/icons/bd824208ab0421ba.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Tilting lists</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Longma eyrie",
+  "intro": "Yang. Pierces a file from the rear. Harmony leaves the survivors vulnerable.",
+  "img": "/icons/b2a23fcff8424840.png",
+  "group": "Grand Cathay",
+  "url": "/defences/longma-eyrie/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/grand-cathay/\">Grand Cathay</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 22 tiles</dd></div><div><dt>Targets</dt><dd>Up to 4</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>10s</td></tr><tr><td>2 of 3</td><td>15s</td></tr><tr><td>1 of 3</td><td>30s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><aside class=\"callout\"><strong>Harmony</strong><p>Keep a staffed post of the opposite aspect within 12 tiles.</p></aside><h2>Other defences in Grand Cathay</h2><ul class=\"sublist\"><li><a href=\"/defences/jade-lion/\"><img src=\"/icons/c9ea7e883841b7e5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Jade lion</a></li><li><a href=\"/defences/sky-lantern/\"><img src=\"/icons/a90463f25b70e7ff.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Sky lantern</a></li><li><a href=\"/defences/moon-gate/\"><img src=\"/icons/e14166c7b44c697f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Moon gate</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Jade lion",
+  "intro": "Yin. Shields a ring of steady defenders. Harmony lends them greater courage.",
+  "img": "/icons/c9ea7e883841b7e5.png",
+  "group": "Grand Cathay",
+  "url": "/defences/jade-lion/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/grand-cathay/\">Grand Cathay</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 7</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>9s</td></tr><tr><td>3 of 4</td><td>12s</td></tr><tr><td>2 of 4</td><td>18s</td></tr><tr><td>1 of 4</td><td>36s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><aside class=\"callout\"><strong>Harmony</strong><p>Keep a staffed post of the opposite aspect within 12 tiles.</p></aside><h2>Other defences in Grand Cathay</h2><ul class=\"sublist\"><li><a href=\"/defences/longma-eyrie/\"><img src=\"/icons/b2a23fcff8424840.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Longma eyrie</a></li><li><a href=\"/defences/sky-lantern/\"><img src=\"/icons/a90463f25b70e7ff.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Sky lantern</a></li><li><a href=\"/defences/moon-gate/\"><img src=\"/icons/e14166c7b44c697f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Moon gate</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Sky lantern",
+  "intro": "Yang. Exposes a unit of distant shooters. Harmony drains extra stamina.",
+  "img": "/icons/a90463f25b70e7ff.png",
+  "group": "Grand Cathay",
+  "url": "/defences/sky-lantern/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/grand-cathay/\">Grand Cathay</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 20 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>11s</td></tr><tr><td>2 of 3</td><td>16.5s</td></tr><tr><td>1 of 3</td><td>33s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><aside class=\"callout\"><strong>Harmony</strong><p>Keep a staffed post of the opposite aspect within 12 tiles.</p></aside><h2>Other defences in Grand Cathay</h2><ul class=\"sublist\"><li><a href=\"/defences/longma-eyrie/\"><img src=\"/icons/b2a23fcff8424840.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Longma eyrie</a></li><li><a href=\"/defences/jade-lion/\"><img src=\"/icons/c9ea7e883841b7e5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Jade lion</a></li><li><a href=\"/defences/moon-gate/\"><img src=\"/icons/e14166c7b44c697f.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Moon gate</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Moon gate",
+  "intro": "Yin. Refreshes a cluster of tired defenders. Harmony speeds their return to battle.",
+  "img": "/icons/e14166c7b44c697f.png",
+  "group": "Grand Cathay",
+  "url": "/defences/moon-gate/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/grand-cathay/\">Grand Cathay</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>10s</td></tr><tr><td>1 of 2</td><td>20s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><aside class=\"callout\"><strong>Harmony</strong><p>Keep a staffed post of the opposite aspect within 12 tiles.</p></aside><h2>Other defences in Grand Cathay</h2><ul class=\"sublist\"><li><a href=\"/defences/longma-eyrie/\"><img src=\"/icons/b2a23fcff8424840.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Longma eyrie</a></li><li><a href=\"/defences/jade-lion/\"><img src=\"/icons/c9ea7e883841b7e5.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Jade lion</a></li><li><a href=\"/defences/sky-lantern/\"><img src=\"/icons/a90463f25b70e7ff.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Sky lantern</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Ice Court rift",
+  "intro": "Ice slows a moving front. Runners and riders lose more striking power.",
+  "img": "/icons/95ea09dbe9950891.png",
+  "group": "Kislev",
+  "url": "/defences/ice-court-rift/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/kislev/\">Kislev</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 15 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>10s</td></tr><tr><td>2 of 3</td><td>15s</td></tr><tr><td>1 of 3</td><td>30s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Kislev</h2><ul class=\"sublist\"><li><a href=\"/defences/stanitsa-hearth/\"><img src=\"/icons/361b41b0c0b9452a.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Stanitsa hearth</a></li><li><a href=\"/defences/ursuns-den/\"><img src=\"/icons/9b6123d2ee419ddc.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ursun’s den</a></li><li><a href=\"/defences/hags-hut/\"><img src=\"/icons/6685c2a951f0250d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Hag’s hut</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Stanitsa hearth",
+  "intro": "Warms exhausted troops in a ring and restores stamina. The protection doubles at night.",
+  "img": "/icons/361b41b0c0b9452a.png",
+  "group": "Kislev",
+  "url": "/defences/stanitsa-hearth/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/kislev/\">Kislev</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 12 tiles</dd></div><div><dt>Targets</dt><dd>Up to 9</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>8s</td></tr><tr><td>3 of 4</td><td>10.7s</td></tr><tr><td>2 of 4</td><td>16s</td></tr><tr><td>1 of 4</td><td>32s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Kislev</h2><ul class=\"sublist\"><li><a href=\"/defences/ice-court-rift/\"><img src=\"/icons/95ea09dbe9950891.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ice Court rift</a></li><li><a href=\"/defences/ursuns-den/\"><img src=\"/icons/9b6123d2ee419ddc.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ursun’s den</a></li><li><a href=\"/defences/hags-hut/\"><img src=\"/icons/6685c2a951f0250d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Hag’s hut</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Ursun’s den",
+  "intro": "Heartens one company in melee. Its attack bonus doubles when nearby foes outnumber allies.",
+  "img": "/icons/9b6123d2ee419ddc.png",
+  "group": "Kislev",
+  "url": "/defences/ursuns-den/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/kislev/\">Kislev</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 16 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>10s</td></tr><tr><td>2 of 3</td><td>15s</td></tr><tr><td>1 of 3</td><td>30s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Kislev</h2><ul class=\"sublist\"><li><a href=\"/defences/ice-court-rift/\"><img src=\"/icons/95ea09dbe9950891.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ice Court rift</a></li><li><a href=\"/defences/stanitsa-hearth/\"><img src=\"/icons/361b41b0c0b9452a.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Stanitsa hearth</a></li><li><a href=\"/defences/hags-hut/\"><img src=\"/icons/6685c2a951f0250d.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Hag’s hut</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Hag’s hut",
+  "intro": "Curses heavy troops, tiring them and sapping their strength. Heavier armour leaves a deeper breach.",
+  "img": "/icons/6685c2a951f0250d.png",
+  "group": "Kislev",
+  "url": "/defences/hags-hut/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/kislev/\">Kislev</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 18 tiles</dd></div><div><dt>Targets</dt><dd>Up to 4</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>8s</td></tr><tr><td>1 of 2</td><td>16s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Kislev</h2><ul class=\"sublist\"><li><a href=\"/defences/ice-court-rift/\"><img src=\"/icons/95ea09dbe9950891.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ice Court rift</a></li><li><a href=\"/defences/stanitsa-hearth/\"><img src=\"/icons/361b41b0c0b9452a.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Stanitsa hearth</a></li><li><a href=\"/defences/ursuns-den/\"><img src=\"/icons/9b6123d2ee419ddc.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Ursun’s den</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Dreadquake mortar",
+  "intro": "Shakes large companies at least six tiles away. The quake wounds, tires and slows foes within five tiles of impact.",
+  "img": "/icons/ba4588b0e2fdf5d4.png",
+  "group": "Chaos Dwarfs",
+  "url": "/defences/dreadquake-mortar/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/chaos-dwarfs/\">Chaos Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>6–23 tiles</dd></div><div><dt>Targets</dt><dd>Up to 9</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 48 <a href=\"/goods/wood/\">Wood</a> and 22 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>14s</td></tr><tr><td>2 of 3</td><td>21s</td></tr><tr><td>1 of 3</td><td>42s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Chaos Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/magma-trench/\"><img src=\"/icons/47e9fd3347ba520c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Magma trench</a></li><li><a href=\"/defences/taurruk-standard/\"><img src=\"/icons/8f7d67a14acf7277.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Taur’ruk standard</a></li><li><a href=\"/defences/hellforge/\"><img src=\"/icons/b2fe431ffa973e7c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Hellforge</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Magma trench",
+  "intro": "A stream of molten rock slows a narrow file and burns through heavy armour for extra damage.",
+  "img": "/icons/47e9fd3347ba520c.png",
+  "group": "Chaos Dwarfs",
+  "url": "/defences/magma-trench/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/chaos-dwarfs/\">Chaos Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Attackers</dd></div><div><dt>Range</dt><dd>Up to 14 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>4 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 60 <a href=\"/goods/wood/\">Wood</a> and 26 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>4 of 4</td><td>10s</td></tr><tr><td>3 of 4</td><td>13.3s</td></tr><tr><td>2 of 4</td><td>20s</td></tr><tr><td>1 of 4</td><td>40s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Chaos Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/dreadquake-mortar/\"><img src=\"/icons/ba4588b0e2fdf5d4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Dreadquake mortar</a></li><li><a href=\"/defences/taurruk-standard/\"><img src=\"/icons/8f7d67a14acf7277.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Taur’ruk standard</a></li><li><a href=\"/defences/hellforge/\"><img src=\"/icons/b2fe431ffa973e7c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Hellforge</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Taur’ruk standard",
+  "intro": "Rallies and speeds a wedge of heavy troops. Their armour adds weight to their blows.",
+  "img": "/icons/8f7d67a14acf7277.png",
+  "group": "Chaos Dwarfs",
+  "url": "/defences/taurruk-standard/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/chaos-dwarfs/\">Chaos Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 16 tiles</dd></div><div><dt>Targets</dt><dd>Up to 6</dd></div><div><dt>Full crew</dt><dd>3 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 42 <a href=\"/goods/wood/\">Wood</a> and 20 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>3 of 3</td><td>9s</td></tr><tr><td>2 of 3</td><td>13.5s</td></tr><tr><td>1 of 3</td><td>27s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Chaos Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/dreadquake-mortar/\"><img src=\"/icons/ba4588b0e2fdf5d4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Dreadquake mortar</a></li><li><a href=\"/defences/magma-trench/\"><img src=\"/icons/47e9fd3347ba520c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Magma trench</a></li><li><a href=\"/defences/hellforge/\"><img src=\"/icons/b2fe431ffa973e7c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Hellforge</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ },
+ {
+  "section": "defences",
+  "name": "Hellforge",
+  "intro": "Seals the armour of fighters in melee. The more exhausted they are, the harder they strike.",
+  "img": "/icons/b2fe431ffa973e7c.png",
+  "group": "Chaos Dwarfs",
+  "url": "/defences/hellforge/",
+  "body": "<dl class=\"facts\"><div><dt>Founder</dt><dd><a href=\"/realms/chaos-dwarfs/\">Chaos Dwarfs</a></dd></div><div><dt>Affects</dt><dd>Defenders</dd></div><div><dt>Range</dt><dd>Up to 13 tiles</dd></div><div><dt>Targets</dt><dd>Up to 5</dd></div><div><dt>Full crew</dt><dd>2 guards</dd></div></dl><h2>Build and staff</h2><p>Choose the defensive fixture at a guard post. Leave space for a 5 × 5 layout. The fixture calls for 36 <a href=\"/goods/wood/\">Wood</a> and 18 <a href=\"/goods/stone/\">Stone</a>.</p><p>During a city attack, guards must be on duty and enemies in range. Having fewer guards on duty lengthens the time between activations.</p><div class=\"twrap\" tabindex=\"0\"><table><thead><tr><th scope=\"col\">Guards present</th><th scope=\"col\">Base interval</th></tr></thead><tbody><tr><td>2 of 2</td><td>8s</td></tr><tr><td>1 of 2</td><td>16s</td></tr><tr><td>None</td><td>Inactive</td></tr></tbody></table></div><h2>Other defences in Chaos Dwarfs</h2><ul class=\"sublist\"><li><a href=\"/defences/dreadquake-mortar/\"><img src=\"/icons/ba4588b0e2fdf5d4.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Dreadquake mortar</a></li><li><a href=\"/defences/magma-trench/\"><img src=\"/icons/47e9fd3347ba520c.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Magma trench</a></li><li><a href=\"/defences/taurruk-standard/\"><img src=\"/icons/8f7d67a14acf7277.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Taur’ruk standard</a></li></ul><h2>Military guides</h2><ul class=\"sublist\"><li><a href=\"/guides/army/\"><img src=\"/images/Orcs.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">From recruits to a field army</a></li><li><a href=\"/guides/ammunition/\"><img src=\"/icons/db3aaacd17fa6825.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Keeping archers supplied</a></li></ul>",
+  "find": [
+   "siege watch",
+   "defense",
+   "defence"
+  ]
+ }
+]
