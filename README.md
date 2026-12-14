@@ -24,5 +24,5 @@ Open http://127.0.0.1:8000/ in your browser. Use a fresh output directory for re
 
 ## Credits
 
-An independent fan reference for Atticus’s Songs of Warhammer mod. Songs of Syx is by Gamatron. Warhammer belongs to Games Workshop. Game artwork and names belong to their respective rights holders. The wiki cover was created with image generation. Cinzel and Source Sans 3 are included with their SIL Open Font Licenses under `public/type/`.
+An independent fan reference for Atticus’s Songs of Warhammer mod. Songs of Syx is by Gamatron. Warhammer belongs to Games Workshop. Game artwork and names belong to their respective rights holders. The wiki cover was created with image generation. Cinzel and Source Sans 3 are included with their SIL Open Font Licenses under `public/type/`. The site uses smaller web subsets named Codex Capitals and Codex Text. The original fonts and licence notices remain available in the same directory.
 

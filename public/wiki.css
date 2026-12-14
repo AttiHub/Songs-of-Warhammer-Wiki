@@ -1,5 +1,5 @@
-@font-face{font-family:Cinzel;font-style:normal;font-weight:400 900;src:url(/type/Cinzel.ttf) format('truetype');font-display:swap}
-@font-face{font-family:Source;font-style:normal;font-weight:200 900;src:url(/type/SourceSans3.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Cinzel;font-style:normal;font-weight:400 900;src:url(/type/CodexCapitals.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Source;font-style:normal;font-weight:200 900;src:url(/type/CodexText.woff2) format('woff2');font-display:swap}
 :root{color-scheme:dark;--bg:#101619;--sun:#f1d092;--brass:#d7ad67;--ivory:#fff2d8;--muted:#a3b2b3;--text:#d4dcdc;--light:#202b2e;--stroke:#394348;--goldline:#66563d;--dark:#0a1013;--title:Cinzel,Georgia,serif;--sans:Source,'Segoe UI',sans-serif;--shadow:0 12px 28px #0005;--inset:clamp(20px,6.4vw,132px);--size:min(1400px,100% - var(--inset)*2)}
 *{box-sizing:border-box}
 html{background:var(--bg);scroll-padding-top:28px}
@@ -42,6 +42,7 @@ summary::-webkit-details-marker{display:none}
 .edit-action{gap:9px;white-space:nowrap;font-size:15px;margin-left:7px}
 .edit-action:hover,.btn:hover,.tree-tools button:hover,.invest button:hover,.slides button:not(:disabled):hover,.bookmark-btn:hover,#paginate button:hover{color:#fff0d0;border-color:var(--sun);background:#403426}
 .banner{background-image:linear-gradient(90deg,#060e14a1 0%,#09121785 30%,transparent 62%),linear-gradient(0deg,#0c1318b8,#09101525 33%,transparent 60%),url(/images/altdorf.webp);background-size:cover;background-position:54% 52%;border-bottom:1px solid #92784f;position:relative}
+.banner{background-image:linear-gradient(90deg,#060e14a1 0%,#09121785 30%,transparent 62%),linear-gradient(0deg,#0c1318b8,#09101525 33%,transparent 60%),image-set(url(/images/city.avif) type("image/avif") 1x,url(/images/altdorf.webp) type("image/webp") 1x);background-size:cover;background-position:54% 52%;border-bottom:1px solid #92784f;position:relative}
 .banner:after{content:'';position:absolute;bottom:-5px;left:50%;height:8px;width:8px;transform:rotate(45deg);background:#cca766;box-shadow:0 0 0 3px #161f20,0 0 0 4px #8f7956}
 .banner .wrap{display:flex;align-items:center;min-height:clamp(382px,31.8vw,526px);position:relative}
 .cover{width:min(56%,660px);padding:38px 0 36px}
@@ -272,6 +273,7 @@ td .talent-img{margin-bottom:5px}
 @media(max-width:725px){
  :root{--inset:5vw}
  .banner{background-image:linear-gradient(90deg,#0b1116af,transparent),linear-gradient(0deg,#0c1519df 1%,#0c121636 91%),url(/images/altdorf.webp);background-position:70% 50%}
+ .banner{background-image:linear-gradient(90deg,#0b1116af,transparent),linear-gradient(0deg,#0c1519df 1%,#0c121636 91%),image-set(url(/images/city-mobile.avif) type("image/avif") 1x,url(/images/altdorf.webp) type("image/webp") 1x);background-position:70% 50%}
  .features,.topics,.entries{grid-template-columns:1fr;gap:10px}
  .feature{gap:16px}.feature>.ic{display:block}
  .cover{padding:42px 0 31px;width:94%}.release{bottom:auto;top:13px;font-size:11px;padding:2px 7px;min-height:22px}
@@ -318,3 +320,4 @@ td .talent-img{margin-bottom:5px}
 
 .defences .article-top .thumb img:not(.portrait){width:80px;height:80px}.visitors .article-top .thumb img:not(.portrait){width:64px;height:64px}.defences .article-top .thumb{height:90px;width:90px}.visitors .article-top .thumb{height:76px;width:76px}
 @media(max-width:600px){.defences .article-top .thumb,.visitors .article-top .thumb{width:58px;height:58px}.defences .article-top .thumb img:not(.portrait),.visitors .article-top .thumb img:not(.portrait){max-height:52px;max-width:52px}}
+picture{display:contents}

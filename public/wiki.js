@@ -12,15 +12,16 @@ const safePath=t=>typeof t==='string'&&/^\/[a-z]+\/[a-z0-9-]+\/$/.test(t)
 const fold=s=>String(s||'').normalize('NFKD').replace(/\p{M}+/gu,'').toLowerCase().replace(/['’]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
 const getJson=async p=>{const response=await fetch(p,{credentials:'omit'});if(!response.ok)throw Error(response.status);return response.json()}
 let catalogue
-function lookup(){
- if(!catalogue)catalogue=getJson('/lookup.json').then(data=>{
+function catalogueRows(data){
   const rows=data.items.map(([url,name,group,img,extra],i)=>{
    if(!safePath(url))throw Error('Bad entry')
    const section=url.split('/')[1],key=fold(name),tags=fold(group+' '+data.names[section])
    return {url,name,group,img,section,i,key,tags,kind:data.names[section],text:key+' '+tags+' '+fold(extra)}
   })
   return {rows,by:new Map(rows.map(r=>[r.url,r]))}
- }).catch(e=>{catalogue=null;throw e})
+}
+function lookup(){
+ if(!catalogue)catalogue=getJson('/lookup.json').then(catalogueRows).catch(e=>{catalogue=null;throw e})
  return catalogue
 }
 const nav=$('#nav'), burger=$('#burger'), panel=$('.find-panel'), menus=$$('.menu')
@@ -82,7 +83,16 @@ function rank(items,value,tag=''){
 }
 function img(x){
  const a=node('div','thumb')
- if(x.img){const pic=node('img',x.img.startsWith('/images/')?'portrait':'');pic.src=x.img;pic.alt='';pic.loading='lazy';a.append(pic)}
+ if(x.img){
+  const realm=x.img.startsWith('/images/')&&x.img.endsWith('.webp'),pic=node('img',realm?'portrait':'')
+  pic.alt='';pic.loading='lazy'
+  if(realm){
+   const box=node('picture'),source=node('source')
+   source.type='image/avif';source.srcset=x.img.slice(0,-5)+'.avif'
+   box.append(source,pic);a.append(box)
+  }else a.append(pic)
+  pic.src=x.img
+ }
  else a.textContent=x.name[0]
  return a
 }
@@ -170,12 +180,12 @@ if(input){
 async function cataloguePage(){
  const saved=$('#bookmarks'),listed=$('#listed'),counter=$('#counter'),pages=$('#paginate')
  if(!results&&!saved&&!listed)return
- const {rows,by}=await lookup()
+ const {rows,by}=listed?catalogueRows(await getJson('/sections/'+listed.dataset.key+'.json')):await lookup()
  if(saved){
   const redraw=()=>entries(saved,bookmarks().reverse().map(url=>by.get(url)).filter(Boolean),false,'No saved articles yet. Use the bookmark on an article to keep it here.')
   window.addEventListener('pageshow',redraw);window.addEventListener('storage',redraw);redraw();return
  }
- const subset=listed?(await getJson('/lists/'+listed.dataset.key+'.json')).map(i=>rows[i]):rows
+ const subset=rows
  const searcher=listed?$('#filter'):input,group=$('#group'),order=$('#order')
  searcher.value=(query.get('q')||'').slice(0,160)
  if(group&&Array.from(group.options).some(x=>x.value===query.get('group')))group.value=query.get('group')

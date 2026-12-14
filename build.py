@@ -72,7 +72,11 @@ def ico(key):
  return '<svg class="ic" aria-hidden="true" width="20" height="20"><use href="/symbols.svg#'+key+'"/></svg>'
 def photo(res,priority=False):
  if res and res.startswith('/'):
-  return '<img alt="" '+('fetchpriority="high" 'if priority else 'loading="lazy" ')+('class="portrait" ' if res.startswith('/images/')else '')+'src="'+e(res)+'">'
+  img='<img alt="" '+('fetchpriority="high" 'if priority else 'loading="lazy" ')+('class="portrait" ' if res.startswith('/images/')else '')+'src="'+e(res)+'">'
+  if res.startswith('/images/') and res.endswith('.webp'):
+   name=e(res[:-5])
+   return '<picture><source type="image/avif" srcset="'+name+'.avif 1x, '+name+'-retina.avif 2x">'+img+'</picture>'
+  return img
  return ''
 def emblem(obj):
  return photo(obj['img']) or ico(categories[obj['section']][2])
@@ -96,12 +100,12 @@ def layout(url,name,desc,main,css='',hideFind=False,noIndex=False,plan=False,ima
  resource=''.join('<script defer src="'+assets[j]+'"></script>'for j in (['wiki.js','planner.js'] if plan else ['wiki.js']))
  fulltitle=e((name+' · Songs of Warhammer Wiki')if url!='/' else 'Songs of Warhammer Wiki · Old World Codex')
  summary=e(desc[:230])
- page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0d171b"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; connect-src 'self'; script-src 'self'; form-action 'self'; frame-src 'none'">'''+('<meta name="robots" content="noindex">'if noIndex else '')+'<title>'+fulltitle+'</title><meta name="description" content="'+summary+'"><meta property="og:type" content="website"><meta property="og:image" content="'+root+'/images/altdorf.webp"><meta property="og:title" content="'+fulltitle+'"><meta property="og:description" content="'+summary+'"><link rel="canonical" href="'+canonical+'"><link rel="icon" href="'+assets['crest.svg']+'" type="image/svg+xml"><link rel="preload" as="font" href="/type/Cinzel.ttf" type="font/ttf" crossorigin><link rel="stylesheet" href="'+assets['wiki.css']+'">'+resource+'</head><body data-version="'+e(ver)+'" class="'+css+'">'+topbar+('' if hideFind else secondBar())+'<main id="main" tabindex="-1">'+main+'</main>'+footer+'<div id="toast" hidden role="status"></div></body></html>'
+ page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0d171b"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; connect-src 'self'; script-src 'self'; form-action 'self'; frame-src 'none'">'''+('<meta name="robots" content="noindex">'if noIndex else '')+'<title>'+fulltitle+'</title><meta name="description" content="'+summary+'"><meta property="og:type" content="website"><meta property="og:image" content="'+root+'/images/altdorf.webp"><meta property="og:title" content="'+fulltitle+'"><meta property="og:description" content="'+summary+'"><link rel="canonical" href="'+canonical+'"><link rel="icon" href="'+assets['crest.svg']+'" type="image/svg+xml"><link rel="preload" as="font" href="/type/CodexCapitals.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="'+assets['wiki.css']+'">'+resource+'</head><body data-version="'+e(ver)+'" class="'+css+'">'+topbar+('' if hideFind else secondBar())+'<main id="main" tabindex="-1">'+main+'</main>'+footer+'<div id="toast" hidden role="status"></div></body></html>'
  write(url[1:]+('index.html' if url.endswith('/')else ''),page)
 def articleCard(x):
  return '<a class="entry" href="'+x['url']+'"><div class="thumb">'+emblem(x)+'</div><div><strong>'+e(x['name'])+'</strong><small>'+e(x['group']or title(x['section']))+'</small></div>'+ico('next')+'</a>'
 def portrait(x,idx):
- return '<a class="realm-card" href="'+x['url']+'">'+photo(x['img'],idx<7)+'<span>'+e(x['name'])+'</span></a>'
+ return '<a class="realm-card" href="'+x['url']+'">'+photo(x['img'],idx<2)+'<span>'+e(x['name'])+'</span></a>'
 def cards(rows,portraits=False):
  if portraits:return '<div class="realms-grid">'+''.join(portrait(x,i)for i,x in enumerate(rows))+'</div>'
  return '<div class="entries">'+''.join(articleCard(x)for x in rows)+'</div>'
@@ -149,6 +153,7 @@ def index(k):
    body+='<div id="listed" data-key="'+k+'">'+cards(objects[:60])+'</div><noscript>'+cards(objects[60:])+'</noscript>'
   body+='<div id="paginate"></div>'
   write('lists/'+k+'.json',compact([searchBy[x['url']] for x in objects]))
+  write('sections/'+k+'.json',compact({'names':{k:title(k)},'items':[search[searchBy[x['url']]] for x in objects]}))
  layout('/'+k+'/',name,lead,body+'</div>','listing')
 def internalHead(name,desc):
  return '<div class="wrap inner">'+heading(name)+'<div class="index-head"><h1>'+e(name)+'</h1><p>'+e(desc)+'</p></div>'
@@ -163,7 +168,7 @@ def staticPages():
  layout('/contribute/','Suggest an edit','Submit a proposed correction for review.',internalHead('Contribute to the codex','Corrections, missing details and better explanations are welcome.')+form+'</div>','propose',False,True)
  about='<div class="guide-prose"><h2>The edition</h2><p>These pages describe <strong>Songs of Warhammer '+e(ver)+'</strong> on the V71 branch of Songs of Syx. The numbers on research, rooms, hero skills and relic pages come from the mod’s published data and runtime. Some requirements and final rates depend on the city, the campaign settings and the language selected in the game.</p>'
  about+='<h2>How to use the wiki</h2><p>Press <kbd>/</kbd> to search. Open the bookmark on any article to keep it on this device. Build links on class pages store the chosen level and ranks in the URL. The wiki never reads a game save.</p><h2>Corrections and privacy</h2><p>A <a href="/contribute/">suggested edit</a> opens a draft in a public GitHub repository. A maintainer checks it before publication. Bookmarks use this browser’s local storage. Search runs on this device. This site uses no third-party analytics, account system or advertising.</p>'
- about+='<h2>Credits</h2><p>A fan reference for <a href="'+forum+'">Songs of Warhammer</a> by Atticus, a mod for Songs of Syx by Gamatron. Warhammer belongs to Games Workshop. This is an independent project. Portraits and game icons are from the mod. The cover illustration was created for this wiki using image generation.</p><p>Cinzel and Source Sans 3 are used under the <a href="/type/Cinzel-OFL.txt">SIL Open Font License</a>. See also the <a href="/type/SourceSans3-OFL.txt">Source Sans 3 licence</a>.</p></div>'
+ about+='<h2>Credits</h2><p>A fan reference for <a href="'+forum+'">Songs of Warhammer</a> by Atticus, a mod for Songs of Syx by Gamatron. Warhammer belongs to Games Workshop. This is an independent project. Portraits and game icons are from the mod. The cover illustration was created for this wiki using image generation.</p><p>Codex Capitals and Codex Text are web subsets of Cinzel and Source Sans 3, respectively, used under the <a href="/type/Cinzel-OFL.txt">SIL Open Font License</a>. See also the <a href="/type/SourceSans3-OFL.txt">Source Sans 3 licence</a>.</p></div>'
  layout('/about/','About the wiki','About the content, versions, credits and privacy of the Old World Codex.',internalHead('About the wiki','A player’s reference to the Old World in Songs of Syx.')+about+'</div>')
 def detail(x):
  k=x['section'];name=x['name'];body=x['body'];route=x['url'];items=[]

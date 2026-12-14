@@ -37,6 +37,10 @@ def check():
             if 'href="/contribute/?page='+url+'"' not in page:fail.append('Missing suggestion link '+url)
             if o['section']=='classes':
                 if page.count('class="talent"')<35 or page.count('data-branch="')!=3 or 'src="'+assets['planner.js']+'"' not in page:fail.append('Bad planner '+url)
+        for group in re.findall(r'srcset="([^"]+)"',page):
+            for entry in group.split(','):
+                checks+=1
+                if entry.strip().split(' ')[0] not in resources:fail.append('Missing image source '+entry)
         for ref,res in tag.findall(page):
             checks+=1
             href=html.unescape(ref or res)
@@ -59,11 +63,12 @@ def check():
     assert set(lookup['names'])==set(db) and len(lookup['items'])==count
     assert {row[0] for row in lookup['items']}==set(articles)
     for k,v in db.items():
-        a=out/'lists'/(k+'.json')
+        a=out/'sections'/(k+'.json')
         if k!='realms':
             assert a.is_file(), k
-            ids=json.loads(a.read_text())
-            assert sorted(lookup['items'][i][0] for i in ids)==sorted(r['url'] for r in v), k
+            listed=json.loads(a.read_text())
+            assert listed['names']=={k:lookup['names'][k]}
+            assert sorted(listed['items'])==sorted(row for row in lookup['items'] if row[0].startswith('/'+k+'/')),k
     site_map=ET.parse(out/'sitemap.xml')
     assert {n.text for n in site_map.iterfind('.//{*}loc')}=={root+u for u in pages if u not in {'/404.html','/contribute/','/saved/','/search/'}}
     for u in sorted(set(articles)-linked):fail.append('Orphan '+u)
