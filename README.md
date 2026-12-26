@@ -1,5 +1,7 @@
 # Old World Codex
 
+**[Player questions for 1.44.81](Player-questions-1.44.81.md)** covers Court warnings, Vampire desks, Authority, watch orders, Skaven heirs, research recovery, map size and provinces.
+
 [Read the Songs of Warhammer player wiki](https://songs-of-warhammer.onrender.com/) · [Suggest an edit](https://songs-of-warhammer.onrender.com/contribute/) · [Get the mod on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3488511597)
 
 This is a versioned player guide to Songs of Warhammer for Songs of Syx. Browse the founding cultures, trace ingredients through workshops, plan a ruler’s talents, look up a case, or reveal a dungeon map when you want a hint. Check the version on the page against your game.
