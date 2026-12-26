@@ -3720,14 +3720,15 @@
  {
   "section": "buildings",
   "name": "Laboratory",
-  "intro": "Scholars study here to produce knowledge for new technologies. Their work must continue or hard-won learning will be lost.",
+  "intro": "Scientists maintain Innovation here. A staffed capital laboratory can restore lost research capacity after a province falls.",
   "img": "",
   "group": "Learning",
   "url": "/buildings/laboratory/",
-  "body": "<dl class=\"facts\"><div><dt>Research</dt><dd><a href=\"/research/alchemical-study/\">Alchemical Study</a> or <a href=\"/research/open-discussion/\">Open Discussion</a></dd></div></dl><h2>Building materials</h2><p><a href=\"/goods/wood/\">Wood</a>, <a href=\"/goods/furniture/\">Furniture</a>, <a href=\"/goods/metal/\">Metal</a>, <a href=\"/goods/machinery/\">Machinery</a></p><details><summary>Furniture and fixtures</summary><ul><li><b>Station</b> · Workplace</li><li><b>Auxiliaries</b> · Increases the efficiency of the room.</li></ul></details><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/research/\">How research works</a></li></ul>",
+  "body": "<dl class=\"facts\"><div><dt>Basic capital room</dt><dd>Available without a technology unlock</dd></div><div><dt>Provincial research</dt><dd><a href=\"/research/alchemical-study/\">Alchemical Study</a> or <a href=\"/research/open-discussion/\">Open Discussion</a></dd></div></dl><h2>Building materials</h2><p><a href=\"/goods/wood/\">Wood</a>, <a href=\"/goods/furniture/\">Furniture</a>, <a href=\"/goods/metal/\">Metal</a>, <a href=\"/goods/machinery/\">Machinery</a></p><details><summary>Furniture and fixtures</summary><ul><li><b>Station</b> · Workplace</li><li><b>Auxiliaries</b> · Increases the efficiency of the room.</li></ul></details><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/research/\">How research works</a></li></ul>",
   "find": [
    "Laboratories"
-  ]
+  ],
+  "version": "1.44.81"
  },
  {
   "section": "buildings",
@@ -3736,8 +3737,9 @@
   "img": "/icons/d3ad7c6e7ef2d5f0.png",
   "group": "Learning",
   "url": "/buildings/plague-lab/",
-  "body": "<dl class=\"facts\"><div><dt>Research</dt><dd><a href=\"/research/dangerous-experiments/\">Dangerous Experiments</a></dd></div></dl><h2>Building materials</h2><p><a href=\"/goods/wood/\">Wood</a>, <a href=\"/goods/metal/\">Metal</a>, <a href=\"/goods/warpstone/\"><img src=\"/icons/ee4b372a92a97ddb.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warpstone</a></p><details><summary>Furniture and fixtures</summary><ul><li><b>Cage-Stack</b> · Holds squeak-test subjects for plague trials — many do not live long.</li><li><b>Warpstone-Censer Rack</b> · Shelf of incense-burners for dosing experiments with warpstone fumes.</li></ul></details><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/research/\">How research works</a></li></ul>",
-  "find": []
+  "body": "<h2>Research output</h2><p>A station supports 22 base Innovation before workforce and technology modifiers. The ordinary <a href=\"/buildings/laboratory/\">Laboratory</a> supports 20. Skaven research still improves output. The same Plague Tests bonus no longer applies twice.</p><dl class=\"facts\"><div><dt>Research</dt><dd><a href=\"/research/dangerous-experiments/\">Dangerous Experiments</a></dd></div></dl><h2>Building materials</h2><p><a href=\"/goods/wood/\">Wood</a>, <a href=\"/goods/metal/\">Metal</a>, <a href=\"/goods/warpstone/\"><img src=\"/icons/ee4b372a92a97ddb.png\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">Warpstone</a></p><details><summary>Furniture and fixtures</summary><ul><li><b>Cage-Stack</b> · Holds squeak-test subjects for plague trials — many do not live long.</li><li><b>Warpstone-Censer Rack</b> · Shelf of incense-burners for dosing experiments with warpstone fumes.</li></ul></details><h2>Related guides</h2><ul class=\"sublist\"><li><a href=\"/guides/research/\">How research works</a></li></ul>",
+  "find": [],
+  "version": "1.44.81"
  },
  {
   "section": "buildings",
